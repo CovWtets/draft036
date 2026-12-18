@@ -1,0 +1,26 @@
+FOTOS: Unsplash (https://unsplash.com/license). Gefunden am 18.12.2026 über die Unsplash-Suche mit Filter „Free“,
+nur Fotos außerhalb der Blöcke „Sponsored images“. Unsplash+ war im ausgelesenen Text nicht erkennbar:
+vor einer Veröffentlichung jede Fotoseite öffnen und prüfen, dass dort „Free to use under the Unsplash License“ steht.
+Quelle jeweils https://images.unsplash.com/photo-<ID>, Fotoseite https://unsplash.com/photos/<Slug>
+
+hero.jpg / hero-m.jpg 1761637822987-282e320d7ee9  Sergej              stone-wall-with-autumn-trees-and-manicured-hedges-R1qv7DLqD-c
+s-block.jpg           1701850009190-2859ba2aeea6  Solømen             a-person-is-putting-cement-on-a-brick-wall-i6V6diaf71A
+s-concrete.jpg        1783125127341-81112b795c23  Salvo Media LLC     modern-white-house-two-garage-doors-and-concrete-driveway-mledaZ8XtVM
+s-stucco.jpg          1765759360956-bef2eaf3efdc  Ussama Azam         white-stucco-house-with-red-tile-roof-and-bougainvillea-KEDQapZIYXc
+s-stone.jpg           1761637823941-0ffae96ec487  Sergej              stone-wall-with-plants-in-the-foreground-f7poIvVWtfg
+s-brick.jpg           1788330937134-f0eb99133077  Defrino Maasy       person-laying-brick-with-metal-trowel-ztdLZIanrXc
+s-pavers.jpg          1780838446281-9394772d07a8  Sergej              circular-paved-patio-with-low-stone-wall-and-green-bushes-NvApISBMvXY
+block-work.jpg        1673865641469-34498379d8af  Bermix Studio       a-man-in-blue-overalls-working-on-cement-nZZfP9QiQ6w
+contact.jpg           1604177421038-9bdba34e78bd  Jon Moore           brown-and-gray-brick-wall-QyBNzUB6wlk
+
+Hinweis: Stockfotos, keine Arbeiten der Firma. Kein Foto vom Instagram-Profil des Kunden verwendet (Userwunsch).
+Echt aus dem Profil (@block.walls.and.concrete) übernommen: Leistungen (Block walls, Concrete, Stucco, Stone, Brick, Pavers)
+und Einsatzgebiet (Riverside, Los Angeles, Orange, San Bernardino County). Alles andere: Platzhalter bzw. eigene Texte.
+Firmenname „Company“, Kontaktdaten Platzhalter. Keine Kundenstimmen, keine Zahlen, keine Versprechen.
+Schriften: Archivo / Inter (SIL OFL), lokal in fonts/.
+g-pool.jpg            1635111300299-e6e677daf7b7  Oak + Motion        a-pool-surrounded-by-palm-trees-and-landscaping-K7aApdbJZcQ
+g-steps.jpg           1761637823407-ef47925c2714  Sergej              curved-paved-seating-area-with-stone-steps-and-greenery-wHs7f3cy098
+g-herring.jpg         1790364752230-2e3228cf5f0c  Arlind Photography  red-brick-pavers-with-long-shadows-HAlZqI74SwU
+g-pour.jpg            1774931363306-5a896cd4dd02  Hammilton Ojijo     construction-workers-pouring-concrete-on-a-sunny-day-8eEkLj8HU_I
+g-plaster.jpg         1768839725085-829e6ac7ac26  Sasun Bughdaryan    hands-applying-plaster-to-a-wall-with-trowels-Re1O5byZ8bY
+g-cap.jpg             1761637823587-1e81a9c63ee2  Sergej              a-wall-made-of-rough-tan-colored-stones-1nCJszqn2D0
